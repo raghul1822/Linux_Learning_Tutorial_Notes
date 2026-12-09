@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Linux Learning for AI Engineers
 
 [![ShellCheck](https://github.com/raghul1822/Linux_Learning_Tutorial_Notes/actions/workflows/shellcheck.yml/badge.svg)](https://github.com/raghul1822/Linux_Learning_Tutorial_Notes/actions/workflows/shellcheck.yml)
@@ -10,13 +9,13 @@ Linux is the default environment for AI engineering: model servers, Docker conta
 
 ## Curriculum
 
-| # | Module | Core topics | Status |
-|---|--------|-------------|--------|
-| 01 | [Foundations & Setup](modules/01-foundations-setup/README.md) | WSL2, Linux architecture, filesystem hierarchy, package management | 🟡 In progress |
-| 02 | [Shell & File Operations](modules/02-shell-file-operations/README.md) | Navigation, file ops, globbing, redirection, pipes, `find`, `grep` | ⬜ Not started |
-| 03 | [Processes, Storage & Text](modules/03-processes-storage-text/README.md) | Process management, disks, `sed`, `awk`, `sort`, `xargs` | ⬜ Not started |
-| 04 | [Networking, Permissions, Scripting](modules/04-networking-permissions-scripting/README.md) | `chmod`/`chown`, SSH, `curl`, cron, Bash scripting | ⬜ Not started |
-| ★ | [Capstone: Log Analyzer](projects/log-analyzer/README.md) | Production-style Bash CLI tool | ⬜ Not started |
+| # | Module | Core topics |
+|---|--------|-------------|
+| 01 | [Foundations & Setup](modules/01-foundations-setup/README.md) | WSL2, Linux architecture, filesystem hierarchy, package management |
+| 02 | [Shell & File Operations](modules/02-shell-file-operations/README.md) | Navigation, file ops, globbing, redirection, pipes, `find`, `grep` |
+| 03 | [Processes, Storage & Text](modules/03-processes-storage-text/README.md) | Process management, disks, `sed`, `awk`, `sort`, `xargs` |
+| 04 | [Networking, Permissions, Scripting](modules/04-networking-permissions-scripting/README.md) | `chmod`/`chown`, SSH, `curl`, cron, Bash scripting |
+| ★ | [Capstone: Log Analyzer](projects/log-analyzer/README.md) | Production-style Bash CLI tool |
 
 Track full progress in [docs/PROGRESS.md](docs/PROGRESS.md). Detailed plan: [docs/SYLLABUS.md](docs/SYLLABUS.md).
 
@@ -65,11 +64,3 @@ linux-learning/
 ## Contributing
 
 Pull requests are welcome for typos, clearer explanations, and additional exercises. See [CONTRIBUTING.md](CONTRIBUTING.md).
-
-## License
-
-[MIT](LICENSE)
-=======
-# Linux_Learning_Tutorial_Notes
-A hands-on Linux learning path for aspiring AI engineers: four structured modules on WSL2 Ubuntu, with exercises, a Bash capstone log analyzer, automated tests, and CI
->>>>>>> 76885c1ffb762ea67a9a23d5146cd2206edac3a8
