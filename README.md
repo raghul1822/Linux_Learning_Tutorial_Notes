@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Linux Learning for AI Engineers
 
 [![ShellCheck](https://github.com/raghul1822/Linux_Learning_Tutorial_Notes/actions/workflows/shellcheck.yml/badge.svg)](https://github.com/raghul1822/Linux_Learning_Tutorial_Notes/actions/workflows/shellcheck.yml)
@@ -68,3 +69,7 @@ Pull requests are welcome for typos, clearer explanations, and additional exerci
 ## License
 
 [MIT](LICENSE)
+=======
+# Linux_Learning_Tutorial_Notes
+A hands-on Linux learning path for aspiring AI engineers: four structured modules on WSL2 Ubuntu, with exercises, a Bash capstone log analyzer, automated tests, and CI
+>>>>>>> 76885c1ffb762ea67a9a23d5146cd2206edac3a8
