@@ -1,0 +1,30 @@
+# Editor and OS files
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Personal notes and scratch work
+scratch/
+*.local.md
+
+# Generated output
+*.log.out
+reports/
+tmp/
+*.tmp
+
+# Secrets: never commit keys or credentials
+*.pem
+*.key
+id_rsa
+id_rsa.*
+id_ed25519
+id_ed25519.*
+.env
+.env.*
+!.env.example
+
+# Personal exercise answers (templates stay in Git)
+modules/*/exercises/answers.md
